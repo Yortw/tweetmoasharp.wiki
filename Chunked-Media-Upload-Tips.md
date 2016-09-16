@@ -1,6 +1,6 @@
 In order to save you from losing hours of your life trying to upload chunked media to Twitter, like I did, please do the following;
 
-* Read the [Twitter Media Upload Guide](https://dev.twitter.com/rest/media/uploading-media)
+* Read the [Twitter Media Upload Guide](https://dev.twitter.com/rest/media/uploading-media). This will give you a basic idea of the flow and what's required.
 * Disabuse yourself of the notion that you know enough to successfully upload chunked media.
 * Make sure when you calling the UploadMediaInit API on the TweetSharp service.
 * Ensure you upload each chunk in serial (if retries are required, make sure each chunk is retried until success before moving on to the next). Do not try to upload chunks in parallel.
