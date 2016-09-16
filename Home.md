@@ -1,3 +1,3 @@
 Welcome to the tweetmoasharp wiki!
 
-[Chunked Media Upload Tips]  
+[[Chunked Media Upload Tips]]  
